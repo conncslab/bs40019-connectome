@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Downloaded connectome data (large; fetched by the notebook)
+Drosophila_brain_model/
+
+# Editors
+.vscode/
+.idea/

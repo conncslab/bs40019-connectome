@@ -1,0 +1,17 @@
+# Packages for Shiu2024_LIF_brain_model_demo.ipynb
+# Tested with Python 3.12 (Brian2 2.10.1, numpy 2.5.5, pandas 3.1.2, pyarrow 26.0.1, matplotlib 3.11.2)
+
+# Simulation
+brian2>=2.7        # spiking neural network simulator (pulls in sympy, Cython, etc.)
+
+# Data handling
+numpy>=1.24
+pandas>=2.0
+pyarrow>=14.0      # needed by pandas.read_parquet() for the connectivity file
+
+# Plotting
+matplotlib>=3.7
+
+# Running the notebook
+notebook>=7.0      # Jupyter Notebook (use `jupyter lab` instead if you prefer: pip install jupyterlab)
+ipykernel>=6.0
